@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "dulcet-hulling-478912-r9",
+  "private_key_id": "c3f35006a2c5874fb02b78196862c95fe46e750b",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQCc0QBIPn8smGE2\noF6mzNZMNQGTxPvTnMwavuABLnNGQNpxNChzaLsh0glTmmIf2cdlQ3RcVulGwn77\nbVU17ryOBH+oXhpmdgQwo6mzK13yirb6NguvNmLdmHjfPzRWmiTk/W8Jr3+dmwqK\nkanmWgAUsdzN4+pn0CyGUTjfuTVHZF+9bZ1W0PZw3F6uDLe2xz46AGrD128X9SYt\n8w2z+dqJe3x1iMXS0N0zLdcj8KuuDPucalIywIiB/Y8RZscw/34bk9lfFC/NZGdi\niLb6t3D+shys4gQ5XrG77Yf3lBJ2NxOB3C1Fw5OBIWzbT/tfJdt9mSLzgyiSW4Zf\nHXZgbX1NAgMBAAECgf8zLQi/4DkGB20MN3EWUUP14kHC9C+SUcP7vNJiRDZH8dkA\nRryeUGli/YzWSZ9GkKW6XkNbrGkdCZy31j8HrKR2shg1V8Nj0+0duxsPalcawRMc\n/JHKYYfEOCZvKA2DnXK5AxDgzViLDD91uLeBEOc9WI2cBqz7DOONYLFy4IeRpT1T\nNEmvgwiBr1I1wNfBWxjUAPFHTWKXFnN5sgNVDtLc0KVV4AkEOpccNtVr+YWAYEjP\nnYomLS6YTeGJEn08MCsaGsIKaZl+e7ltjLZTBq4iwJKLu7mBQUwxgfdkFF6ZF7VO\nq2F6BwmoXko/sZO6Edm2r0Mv2e82pRGQ6t+/ESECgYEA0hiIUbdZ5rXa0ThVzOSS\nDgzOV3rkiIgEXAYcjutGDEJkn6sTDfqtRuFHqh5SR4VZ9FpK0tUoBVXdgc8/54JA\nPrKUUtX3oX7acugYKOf9KVZDGfvq2d3gckS5UYlWfzX/MwEr4/IXkI6rSgfjLiNW\nxjwrH0IcUe1yuhKX6rKXKLECgYEAvxRYiLTaITejru+1wwPleW4T365k/WPpBDlO\nHjfN7QaJX0NLRUgx7qrrOF2CKLNfQL1J3EMYPHULx7330EoUC0V9SKsYmzyFT4Dm\n22VdvvvfDvIdxW7knu6EphMOgpzXKT8O/ZzRX3cv3FXJdHobRa1UOKzX4k1kROHp\nBr1MRV0CgYEAowt+30vXbQA8bJm3nGbWIik2CRXKPVqxZ2kmyJM1rVXpGTB+fR7J\nUnSKVS9q0y5d/RAFeVEK2fklChR4l4WxrfaQvShoIOB9TydneHdxNJ9JO+URATr7\ncDJ9TxWyFs8k2cRS93dtajYOIEm2uJucQAN5w6xepgYMPvMnCnDGdkECgYB4wVnm\nIy0K+welgXYD5Y16/RbwMF1ASYi0E6cLr8ai+ZONMZD7GtH7e+alO2sLX7hdyIJK\nAdjqNCoatDJNXtNmACdZ6k7lpAy3nsXGdzwUe0aPQnGQGTHAQwpvjfGIl6feOCy4\nGAe1ZjRH8asbwiNEGHL2Uj0oljI82ewTR0RRPQKBgQCcBygQfL7jWQP+e/psimdV\n1vuMxsRkqDP1zzjtGlmDPzu5SxNDT234EH7mE84kj/BGrzZoKnAuo5oYMC/NMBQR\nQaJ9qvt8ASZDQpoX4WndvA8f7xVE5RpkqLAMfXpTehLBC4n8BoC0T4aldc333w82\nIcs3jeMlxli5SrSe1UILJA==\n-----END PRIVATE KEY-----\n",
+  "client_email": "vision-api-sa@dulcet-hulling-478912-r9.iam.gserviceaccount.com",
+  "client_id": "106155146075281590919",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/vision-api-sa%40dulcet-hulling-478912-r9.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
